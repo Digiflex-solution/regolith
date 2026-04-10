@@ -1,0 +1,18 @@
+ruamel.yaml
+ruamel.yaml.clib
+bibtexparser
+docutils
+jinja2
+cerberus
+flatten-dict
+xonsh
+rever
+openpyxl
+nameparser
+pandas
+pymongo
+matplotlib-base
+habanero
+google-api-python-client
+google-auth-oauthlib
+wxpython          # needed for gooey but can't build from pip
